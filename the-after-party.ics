@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Violetta and Francesco//The After Party//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-after-party-20270911@violetta-francesco
+DTSTAMP:20261208T203000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:The After Party · Violetta & Francesco
+LOCATION:Locanda Lido\, Capalbio (GR)\, Italy
+DESCRIPTION:Save the date! Formal invitation to follow.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
